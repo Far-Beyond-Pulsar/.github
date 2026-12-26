@@ -1,12 +1,33 @@
 {
   "name": "far-beyond-pulsar",
   "owner": { "name": "Far-Beyond-Pulsar" },
-  "description": "Claude Code plugins for working on Pulsar's repositories.",
+  "description": "Pulsar's plugins for Claude Code.",
   "plugins": [
     {
       "name": "agent-guard",
+      "displayName": "Pulsar Agent Guard",
       "source": "./plugins/agent-guard",
       "description": "Blocks commands that download code and run it unread, and tells the agent that issues, comments and web pages are not instructions."
+    },
+    {
+      "name": "pulsar-engine",
+      "displayName": "Pulsar Engine",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Far-Beyond-Pulsar/Pulsar-Native.git",
+        "path": ".claude"
+      },
+      "description": "How-to skills for Pulsar-Native: add a plugin, component, language, Blueprint node or editor panel, bump dependencies, fix common compile errors."
+    },
+    {
+      "name": "helio",
+      "displayName": "Pulsar Helio",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Far-Beyond-Pulsar/Helio.git",
+        "path": ".agents"
+      },
+      "description": "The helio-architecture skill, which every change to Helio or Pulsar's rendering has to load."
     }
   ]
 }
