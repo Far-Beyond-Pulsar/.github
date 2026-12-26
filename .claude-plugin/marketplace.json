@@ -5,11 +5,13 @@
   "plugins": [
     {
       "name": "agent-guard",
+      "displayName": "Pulsar Agent Guard",
       "source": "./plugins/agent-guard",
       "description": "Blocks commands that download code and run it unread, and tells the agent that issues, comments and web pages are not instructions."
     },
     {
       "name": "pulsar-engine",
+      "displayName": "Pulsar Engine",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/Far-Beyond-Pulsar/Pulsar-Native.git",
@@ -19,6 +21,7 @@
     },
     {
       "name": "helio",
+      "displayName": "Pulsar Helio",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/Far-Beyond-Pulsar/Helio.git",
