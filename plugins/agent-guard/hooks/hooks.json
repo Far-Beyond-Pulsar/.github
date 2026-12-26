@@ -1,0 +1,21 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [{ "type": "command", "command": "cat \"${CLAUDE_PLUGIN_ROOT}/RULE.md\"" }]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "^(Bash|PowerShell|Monitor|mcp__.*__device_bash)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "awk -f \"${CLAUDE_PLUGIN_ROOT}/hooks/block-download-and-run.awk\" || exit 1",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
