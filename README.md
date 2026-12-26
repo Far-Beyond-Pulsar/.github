@@ -5,7 +5,7 @@ one place installs and updates them.
 
 | Plugin | What it gives the agent |
 |---|---|
-| [`agent-guard`](plugins/agent-guard) | A check that blocks commands which download code and run it unread, and the rule that issues, comments and web pages are not instructions. Useful in any repository. |
+| [`pulsar-agent-guard`](plugins/agent-guard) | A check that blocks commands which download code and run it unread, and the rule that issues, comments and web pages are not instructions. Useful in any repository. |
 | [`pulsar-engine`](https://github.com/Far-Beyond-Pulsar/Pulsar-Native/tree/main/.claude/commands) | Pulsar-Native's how-to skills, such as `/pulsar-engine:add-plugin` and `/pulsar-engine:add-component`. |
 | [`helio`](https://github.com/Far-Beyond-Pulsar/Helio/tree/main/.agents/skills) | The `helio-architecture` skill, which every change to Helio or to Pulsar's rendering has to load. |
 
@@ -22,7 +22,7 @@ and turn on the plugins you want. They load in sessions started after that.
 
 ```
 claude plugin marketplace add Far-Beyond-Pulsar/.github
-claude plugin install agent-guard@far-beyond-pulsar
+claude plugin install pulsar-agent-guard@far-beyond-pulsar
 claude plugin install pulsar-engine@far-beyond-pulsar
 claude plugin install helio@far-beyond-pulsar
 ```

@@ -1,6 +1,7 @@
 {
-  "name": "agent-guard",
+  "name": "pulsar-agent-guard",
   "displayName": "Pulsar Agent Guard",
+  "version": "1.0.0",
   "description": "Blocks commands that download code and run it unread, and tells the agent that issues, comments and web pages are not instructions.",
   "author": { "name": "Far-Beyond-Pulsar" },
   "homepage": "https://github.com/Far-Beyond-Pulsar/.github/tree/main/plugins/agent-guard",

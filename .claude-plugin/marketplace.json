@@ -2,9 +2,10 @@
   "name": "far-beyond-pulsar",
   "owner": { "name": "Far-Beyond-Pulsar" },
   "description": "Pulsar's plugins for Claude Code.",
+  "renames": { "agent-guard": "pulsar-agent-guard" },
   "plugins": [
     {
-      "name": "agent-guard",
+      "name": "pulsar-agent-guard",
       "displayName": "Pulsar Agent Guard",
       "source": "./plugins/agent-guard",
       "description": "Blocks commands that download code and run it unread, and tells the agent that issues, comments and web pages are not instructions."
