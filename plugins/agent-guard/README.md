@@ -46,7 +46,8 @@ a container without your passwords and keys. Claude Code's own sandbox
 [does not run directly on Windows](https://code.claude.com/docs/en/sandboxing), only in WSL2, and its documentation
 says that it is no security boundary.
 
-It can also stop a command that is fine, such as an installer you trust. Run that one yourself.
+A command that only prints, searches for or saves such text, for example into a document, goes through. The check can
+still stop a command that is fine, such as an installer you trust. Run that one yourself.
 
 ## Change it
 
