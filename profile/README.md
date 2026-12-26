@@ -12,4 +12,6 @@ You will find bugs. When you do, we’ll fix them together. Collaboration, curio
 
 If you like poking at engine internals, trying new high performance feature ideas, or helping shape something from the ground up, you’re in the right place.
 
+Working on Pulsar with an AI agent? Install [our plugins for Claude Code](https://github.com/Far-Beyond-Pulsar/.github#readme).
+
 [Additional Guidelines](https://github.com/Far-Beyond-Pulsar/Community/tree/main)
