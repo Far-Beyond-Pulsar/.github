@@ -4,7 +4,7 @@
 # prints why and exits 0; otherwise it exits 1, and awk's own failures exit 2. check.sh turns that into the hook's
 # answer. Plain awk, because it is on Linux and macOS and comes with Git for Windows, so nothing has to be installed.
 #
-# Source: https://github.com/Far-Beyond-Pulsar/.github, plugins/agent-guard. Pulsar-Native keeps a copy in
+# Source: plugins/agent-guard in the Far-Beyond-Pulsar/.github repository. Pulsar-Native keeps a copy in
 # .claude/hooks/. Change it at the source, with a case in tests/agent-guard/cases.txt, then copy it.
 #
 # This is a net for known shapes, not a wall: README.md, "What it cannot catch".
